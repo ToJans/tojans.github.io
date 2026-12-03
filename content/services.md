@@ -5,6 +5,14 @@ nodate = true
 nopaging = true
 +++
 
+## What I do now
+
+These days I build [Easy Cyber Protection](https://easycyberprotection.com/), a NIS2 compliance platform for MSPs and their SME clients. If your clients need to show NIS2 or CyFun readiness, that is where I can help.
+
+For AI automation, see [Coronis](https://coronis.ai/). For 3D configurators, see [CPQ3D](https://cpq3d.com/).
+
+## Before that: strategic consultancy
+
 Over a decade of consulting helped me to identify what I do best: 
 
 <blockquote>
@@ -37,9 +45,9 @@ Over the years, I helped organizations to:
 
 ## Clients
 
-My clients where mostly large/corporate/governmental organizations in sectors like finance/energy (trading)/Aviation/IT services/..., although I have experience with some start-ups and high-end consultants as well.
+My clients were mostly large/corporate/governmental organizations in sectors like finance/energy (trading)/Aviation/IT services/..., although I have experience with some start-ups and high-end consultants as well.
 
-You can check some of my refences via [my LinkedIn profile](https://www.linkedin.com/in/tomjanssens/).
+You can check some of my references via [my LinkedIn profile](https://www.linkedin.com/in/tomjanssens/).
 
 ## Let's connect
 

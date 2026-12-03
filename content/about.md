@@ -21,9 +21,9 @@ My hands-on software background is mostly in Azure/C#, TypeScript, Vue, but I al
 
 ## What I'm building now
 
-- [CPQ3D](https://cpq3d.com/): 3D configurators for outdoor-living dealers. Your visitors design their pergola, veranda or carport in 3D and request a quote. Live in minutes, pay per quote request.
-- [Easy Cyber Protection](https://easycyberprotection.com/): NIS2/CyFun audit-readiness for Belgian MSPs and the SMEs they serve.
-- [Coronis](https://coronis.ai/): practical AI for SMEs. One working automation in two weeks, fixed price, money back if we miss the agreed result.
+[Easy Cyber Protection](https://easycyberprotection.com/) gets most of my time. It is a NIS2 compliance platform built on CyberFundamentals (CyFun), the Belgian framework. MSPs run it under their own brand to get their SME clients audit-ready.
+
+I also run [Coronis](https://coronis.ai/) (practical AI automation for SMEs) and [CPQ3D](https://cpq3d.com/) (3D configurators for outdoor-living dealers).
 
 ## Let's connect
 
